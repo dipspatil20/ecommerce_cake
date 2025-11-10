@@ -1,0 +1,298 @@
+/* 🌼 General Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #fff6f1, #fdeaf2);
+  margin: 0;
+  padding: 0;
+  color: #5a5a5a;
+  transition: background 0.5s ease-in-out;
+}
+
+/* 🌸 Navbar */
+.navbar {
+  background: linear-gradient(90deg, #d16ba5, #f9a1bc);
+  padding: 14px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+  animation: fadeDown 0.7s ease;
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  position: relative;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffeef6;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #fff;
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* 🍰 Container */
+.container {
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 25px;
+  background: #fffdfd;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(209, 107, 165, 0.2);
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 💬 Flash Messages */
+.flash {
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  width: 85%;
+  animation: popUp 0.4s ease;
+}
+
+@keyframes popUp {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.flash.success { background-color: #d8f8d8; color: #116611; }
+.flash.danger  { background-color: #ffe1e1; color: #8b0000; }
+.flash.info    { background-color: #e1f0ff; color: #004085; }
+.flash.warning { background-color: #fff3cd; color: #856404; }
+
+/* 🧁 Cake Cards */
+.cake-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.cake-card {
+  background: linear-gradient(145deg, #fff8f8, #fff4f2);
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.cake-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(209, 107, 165, 0.25);
+}
+
+.cake-card img {
+  width: 100%;
+  height: 230px; /* increased height slightly */
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  transition: transform 0.4s ease, filter 0.3s ease;
+  background-color: #fff8f8;
+}
+.cake-card:hover img {
+  transform: scale(1.05);
+  filter: brightness(1.05);
+}
+
+.cake-card h3 {
+  color: #d16ba5;
+  margin: 10px 0 4px;
+  font-size: 18px;
+}
+
+.cake-card p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* 🌟 Buttons */
+.btn {
+  background: linear-gradient(135deg, #d16ba5, #f9a1bc);
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #c75d9d, #f188a8);
+  transform: scale(1.05);
+}
+
+/* Small Buttons */
+.btn.small-btn {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+.btn.small-btn.danger {
+  background: linear-gradient(135deg, #f06262, #d84c4c);
+}
+
+.btn.small-btn.danger:hover {
+  background: linear-gradient(135deg, #e23f3f, #b93232);
+}
+
+/* 🛒 Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background: #f9a1bc;
+  color: white;
+  padding: 10px;
+  font-weight: 600;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #f3c8d8;
+}
+
+tr:nth-child(even) {
+  background: #fff6f9;
+}
+
+tr:hover {
+  background: #ffe9f2;
+  transition: 0.3s;
+}
+
+/* 🌷 Forms */
+form {
+  margin-top: 15px;
+  animation: fadeIn 0.8s ease;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid #f9a1bc;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #d16ba5;
+  box-shadow: 0 0 6px rgba(209, 107, 165, 0.3);
+}
+
+/* 🩷 Admin Dashboard */
+.admin-section h3 {
+  background: linear-gradient(90deg, #d16ba5, #f9a1bc);
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* 🩶 Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: linear-gradient(90deg, #d16ba5, #f9a1bc);
+  color: white;
+  font-weight: 500;
+  margin-top: 40px;
+  letter-spacing: 0.5px;
+}
+
+/* ✨ Smooth Animations */
+@keyframes floatUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar a {
+    display: block;
+    margin: 5px 0;
+  }
+
+  .cake-card img {
+    height: 160px;
+  }
+
+  .container {
+    width: 95%;
+    padding: 15px;
+  }
+}
+
+/* 💖 Buttons beside each other on Cake Card */
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.wishlist-btn {
+  background: linear-gradient(135deg, #f9a1bc, #d16ba5);
+}
+
+.wishlist-btn:hover {
+  background: linear-gradient(135deg, #e788a8, #b34f8a);
+  transform: scale(1.05);
+}
