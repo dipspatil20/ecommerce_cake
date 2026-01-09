@@ -1,51 +1,44 @@
-🎂 SweetBite Cakes – E-Commerce Website
 
-A full-stack Flask-based e-commerce web application for online cake ordering with user authentication, cart, wishlist, custom cake requests, and an admin management dashboard.
+# 🎂 SweetBite Cakes – E-Commerce Website
 
-🚀 Features
-👤 User Features
+A full-stack **Flask-based e-commerce web application** for online cake ordering with user authentication, cart, wishlist, custom cake requests, and an admin management dashboard.
 
-User Registration & Login (Flask-Login)
+---
 
-Browse cakes with flavour filter
+## 🚀 Features
 
-Add cakes to Cart and Wishlist
+### 👤 User Features
+- User Registration & Login (Flask-Login)
+- Browse cakes with flavour filter
+- Add cakes to Cart and Wishlist
+- Checkout with address details
+- Simulated payment flow
+- Custom cake request with image upload
 
-Checkout with address details
+### 🛠️ Admin Features
+- Admin login access
+- Add & delete cakes with images
+- View and manage customer orders
+- Confirm or cancel orders
+- View custom cake requests with uploaded images
+- View registered users
 
-Simulated payment flow
+---
 
-Custom cake request with image upload
+## 🧰 Tech Stack
+- **Backend:** Python, Flask
+- **Database:** SQLite, SQLAlchemy ORM
+- **Frontend:** HTML, CSS, JavaScript, Jinja2
+- **Authentication:** Flask-Login, Werkzeug
+- **File Uploads:** Secure image handling
+- **Version Control:** Git, GitHub
 
-🛠️ Admin Features
+---
 
-Admin login access
+## 🗂️ Project Structure
 
-Add & delete cakes with images
+```
 
-View and manage customer orders
-
-Confirm or cancel orders
-
-View custom cake requests with uploaded images
-
-View registered users
-
-🧰 Tech Stack
-
-Backend: Python, Flask
-
-Database: SQLite, SQLAlchemy ORM
-
-Frontend: HTML, CSS, JavaScript, Jinja2
-
-Authentication: Flask-Login, Werkzeug
-
-File Uploads: Secure image handling
-
-Version Control: Git, GitHub
-
-🗂️ Project Structure
 cake_ecommerce/
 │
 ├── app.py
@@ -77,71 +70,87 @@ cake_ecommerce/
 │
 └── README.md
 
-⚙️ Installation & Setup
-1️⃣ Clone the repository
+````
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repository
+```bash
 git clone https://github.com/your-username/sweetbite-cakes.git
 cd sweetbite-cakes
+````
 
-2️⃣ Create virtual environment
+### 2️⃣ Create virtual environment
+
+```bash
 python -m venv venv
 venv\Scripts\activate   # Windows
+```
 
-3️⃣ Install dependencies
+### 3️⃣ Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-4️⃣ Run the application
+### 4️⃣ Run the application
+
+```bash
 python app.py
+```
 
+### 🌐 Visit
 
-Visit:
-
+```
 http://127.0.0.1:5000/
+```
 
-🔐 Admin Access
+---
+
+## 🔐 Admin Access
 
 Create a user with username:
 
+```
 admin
+```
 
+**Admin-only routes:**
 
-Admin-only routes:
+* `/admin_dashboard`
+* `/admin_add_cake`
 
-/admin_dashboard
+---
 
-/admin_add_cake
+## 🧠 Key Learnings
 
-🧠 Key Learnings
+* Flask application structure
+* SQLAlchemy ORM relationships
+* User authentication & session handling
+* Secure image upload handling
+* Jinja2 templating & dynamic UI rendering
+* Real-world CRUD operations
+* Role-based access (Admin vs User)
 
-Flask application factory pattern
+---
 
-SQLAlchemy ORM relationships
+## 🔮 Future Enhancements
 
-User authentication & session handling
+* Payment gateway integration (Razorpay / Stripe)
+* Email notifications
+* Product ratings & reviews
+* Order tracking
+* Deployment on AWS / Render / Railway
+* REST API for mobile apps
 
-Secure image upload and path handling
+---
 
-Jinja2 templating & dynamic UI rendering
+## 👨‍💻 Author
 
-Real-world CRUD operations
-
-Admin vs user role management
-
-🔮 Future Enhancements
-
-Payment gateway integration (Razorpay / Stripe)
-
-Email notifications for orders
-
-Product ratings & reviews
-
-Order tracking
-
-Deployment on AWS / Render / Railway
-
-REST API support for mobile apps
-
-👨‍💻 Author
-
-Dipalee Patil
+**Darshan**
 Aspiring Full-Stack / Data Engineer
 Built as a learning-oriented real-world Flask project
+
+````
