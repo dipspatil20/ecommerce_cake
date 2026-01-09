@@ -149,7 +149,7 @@ admin
 
 ## 👨‍💻 Author
 
-**Darshan**
+**Dipalee Patil**
 Aspiring Full-Stack / Data Engineer
 Built as a learning-oriented real-world Flask project
 
